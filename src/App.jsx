@@ -3,6 +3,7 @@ import Container from "./components/Container";
 import BookOrder from "./components/BookOrder";
 import CardsControlled from './components/CardsControlled';
 import CardsUncontrolled from './components/CardsUncontrolled';
+import Timer from "./components/Timer";
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
       <BookOrder/>
       <CardsControlled />
       <CardsUncontrolled />
+      <Timer />
     </div>
   )
 }
