@@ -4,6 +4,7 @@ import BookOrder from "./components/BookOrder";
 import CardsControlled from './components/CardsControlled';
 import CardsUncontrolled from './components/CardsUncontrolled';
 import Timer from "./components/Timer";
+import Quotes from "./components/Quotes";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <CardsControlled />
       <CardsUncontrolled />
       <Timer />
+      <Quotes />
     </div>
   )
 }
